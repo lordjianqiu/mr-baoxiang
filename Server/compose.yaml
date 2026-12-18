@@ -1,0 +1,38 @@
+name: mr-baoxiang
+services:
+  auction:
+    build: .
+    restart: unless-stopped
+    environment:
+      AUCTION_DEV_AUTH: "0"
+      META_APP_ID: ${META_APP_ID:?Set META_APP_ID in .env}
+      META_APP_SECRET_FILE: /run/secrets/meta_app_secret
+    secrets:
+      - meta_app_secret
+    volumes:
+      - auction_data:/data
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      auction:
+        condition: service_healthy
+    environment:
+      AUCTION_DOMAIN: ${AUCTION_DOMAIN:?Set AUCTION_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+secrets:
+  meta_app_secret:
+    file: ./secrets/meta-app-secret.txt
+
+volumes:
+  auction_data:
+  caddy_data:
+  caddy_config:

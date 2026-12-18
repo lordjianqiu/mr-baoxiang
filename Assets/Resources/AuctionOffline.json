@@ -1,0 +1,443 @@
+{
+  "guide": {
+    "lots": [
+      {
+        "id": "seal",
+        "model": "seal",
+        "name": "市集铜印",
+        "tier": 1,
+        "width": 1,
+        "depth": 1,
+        "height": 0.8,
+        "valueMin": 99,
+        "valueMax": 2300
+      },
+      {
+        "id": "dock-sketch",
+        "model": "map",
+        "name": "旧码头草图",
+        "tier": 1,
+        "width": 2,
+        "depth": 2,
+        "height": 0.18,
+        "valueMin": 900,
+        "valueMax": 8900
+      },
+      {
+        "id": "vase",
+        "model": "vase",
+        "name": "青釉瓷瓶",
+        "tier": 2,
+        "width": 2,
+        "depth": 2,
+        "height": 2.9,
+        "valueMin": 4100,
+        "valueMax": 24000
+      },
+      {
+        "id": "ship-study",
+        "model": "ship",
+        "name": "港口帆船习作",
+        "tier": 2,
+        "width": 3,
+        "depth": 2,
+        "height": 2.2,
+        "valueMin": 7200,
+        "valueMax": 54000
+      },
+      {
+        "id": "pearl",
+        "model": "pearl",
+        "name": "东方明珠",
+        "tier": 3,
+        "width": 2,
+        "depth": 2,
+        "height": 8.8,
+        "valueMin": 22000,
+        "valueMax": 240000
+      },
+      {
+        "id": "jade-seal",
+        "model": "seal",
+        "name": "云纹玉印",
+        "tier": 3,
+        "width": 1,
+        "depth": 1,
+        "height": 1.2,
+        "valueMin": 32000,
+        "valueMax": 160000
+      },
+      {
+        "id": "ship",
+        "model": "ship",
+        "name": "远洋帆船",
+        "tier": 4,
+        "width": 4,
+        "depth": 2,
+        "height": 3.2,
+        "valueMin": 130000,
+        "valueMax": 930000
+      },
+      {
+        "id": "reef-chart",
+        "model": "map",
+        "name": "潮礁手绘海图",
+        "tier": 4,
+        "width": 4,
+        "depth": 3,
+        "height": 0.22,
+        "valueMin": 175000,
+        "valueMax": 1500000
+      },
+      {
+        "id": "map",
+        "model": "map",
+        "name": "藏宝图",
+        "tier": 5,
+        "width": 6,
+        "depth": 6,
+        "height": 0.35,
+        "valueMin": 650000,
+        "valueMax": 6200000
+      },
+      {
+        "id": "celadon",
+        "model": "vase",
+        "name": "海雨青瓷",
+        "tier": 5,
+        "width": 2,
+        "depth": 2,
+        "height": 3.5,
+        "valueMin": 510000,
+        "valueMax": 8700000
+      },
+      {
+        "id": "flagship",
+        "model": "ship",
+        "name": "鎏金旗舰",
+        "tier": 6,
+        "width": 5,
+        "depth": 3,
+        "height": 4.6,
+        "valueMin": 3200000,
+        "valueMax": 15500000
+      },
+      {
+        "id": "sunken-atlas",
+        "model": "map",
+        "name": "沉洲星海图",
+        "tier": 6,
+        "width": 6,
+        "depth": 6,
+        "height": 0.38,
+        "valueMin": 30000000,
+        "valueMax": 30000000
+      },
+      {
+        "id": "caravan-token",
+        "model": "seal",
+        "name": "北驿商号木牌",
+        "tier": 1,
+        "width": 1,
+        "depth": 1,
+        "height": 0.4,
+        "valueMin": 450,
+        "valueMax": 3900
+      },
+      {
+        "id": "old-tide-log",
+        "model": "map",
+        "name": "旧潮汐记录册",
+        "tier": 1,
+        "width": 3,
+        "depth": 2,
+        "height": 0.28,
+        "valueMin": 600,
+        "valueMax": 4200
+      },
+      {
+        "id": "rain-carafe",
+        "model": "vase",
+        "name": "细雨陶壶",
+        "tier": 2,
+        "width": 2,
+        "depth": 2,
+        "height": 2.4,
+        "valueMin": 4400,
+        "valueMax": 21000
+      },
+      {
+        "id": "harbor-tower-cast",
+        "model": "pearl",
+        "name": "港湾灯塔铸样",
+        "tier": 2,
+        "width": 1,
+        "depth": 1,
+        "height": 4.6,
+        "valueMin": 6800,
+        "valueMax": 40500
+      },
+      {
+        "id": "counterweight-seal",
+        "model": "seal",
+        "name": "衡川铜权印",
+        "tier": 3,
+        "width": 1,
+        "depth": 1,
+        "height": 1.5,
+        "valueMin": 50000,
+        "valueMax": 173000
+      },
+      {
+        "id": "cedar-ferry",
+        "model": "ship",
+        "name": "杉木渡船样机",
+        "tier": 3,
+        "width": 4,
+        "depth": 2,
+        "height": 2.1,
+        "valueMin": 33000,
+        "valueMax": 185000
+      },
+      {
+        "id": "obsidian-vase",
+        "model": "vase",
+        "name": "墨潮黑釉瓶",
+        "tier": 4,
+        "width": 2,
+        "depth": 2,
+        "height": 3.6,
+        "valueMin": 145000,
+        "valueMax": 950000
+      },
+      {
+        "id": "twin-ring-observatory",
+        "model": "pearl",
+        "name": "双环天文台",
+        "tier": 4,
+        "width": 2,
+        "depth": 2,
+        "height": 9.7,
+        "valueMin": 181000,
+        "valueMax": 980000
+      },
+      {
+        "id": "gilded-wind-vase",
+        "model": "vase",
+        "name": "金线踏浪瓶",
+        "tier": 5,
+        "width": 3,
+        "depth": 3,
+        "height": 4.2,
+        "valueMin": 720000,
+        "valueMax": 5900000
+      },
+      {
+        "id": "monsoon-roll",
+        "model": "map",
+        "name": "南风远洋测绘卷",
+        "tier": 5,
+        "width": 4,
+        "depth": 3,
+        "height": 0.4,
+        "valueMin": 780000,
+        "valueMax": 6900000
+      },
+      {
+        "id": "horizon-lighthouse",
+        "model": "pearl",
+        "name": "长昼领航塔",
+        "tier": 6,
+        "width": 2,
+        "depth": 2,
+        "height": 12.6,
+        "valueMin": 3800000,
+        "valueMax": 20000000
+      },
+      {
+        "id": "polar-fleet",
+        "model": "ship",
+        "name": "极航旗舰原型",
+        "tier": 6,
+        "width": 5,
+        "depth": 3,
+        "height": 5.2,
+        "valueMin": 7300000,
+        "valueMax": 25600000
+      },
+      {
+        "id": "watchlight-staff",
+        "model": "staff",
+        "name": "守夜灯杖",
+        "tier": 2,
+        "width": 1,
+        "depth": 5,
+        "height": 0.7,
+        "valueMin": 7800,
+        "valueMax": 47000
+      },
+      {
+        "id": "red-dune-coupe",
+        "model": "car",
+        "name": "赤沙双座跑车",
+        "tier": 3,
+        "width": 5,
+        "depth": 5,
+        "height": 1.5,
+        "valueMin": 43000,
+        "valueMax": 278000
+      },
+      {
+        "id": "morning-star-diamond",
+        "model": "gem",
+        "name": "晨星钻石",
+        "tier": 4,
+        "width": 1,
+        "depth": 1,
+        "height": 1,
+        "valueMin": 158000,
+        "valueMax": 1200000
+      }
+    ],
+    "roles": [
+      {
+        "id": "surveyor",
+        "name": "测绘员",
+        "timing": "第 1 轮",
+        "description": "查明最多 8 件拍品的完整底座轮廓。可以按宽×深在藏品图鉴找候选。"
+      },
+      {
+        "id": "curator",
+        "name": "鉴色师",
+        "timing": "第 1 轮",
+        "description": "查明最多 8 件拍品的品质。每件只亮一个占格，颜色对应品质。"
+      },
+      {
+        "id": "appraiser",
+        "name": "断代师",
+        "timing": "第 1、3 轮",
+        "description": "首轮获知紫色及以上拍品的件数区间。第三轮追加最多 3 件高品质拍品的轮廓。"
+      },
+      {
+        "id": "seeker",
+        "name": "寻珍客",
+        "timing": "第 1、4 轮",
+        "description": "首轮看一件至少占 8 格的底座。第四轮联鉴最多 3 件同类大件，查明轮廓和品质。"
+      }
+    ],
+    "tools": [
+      {
+        "id": "scanner",
+        "name": "轮廓扫描仪",
+        "price": 6000,
+        "description": "显示最多 3 件拍品的完整底座轮廓。"
+      },
+      {
+        "id": "prism",
+        "name": "品质棱镜",
+        "price": 8000,
+        "description": "显示最多 3 件拍品的品质，每件点亮一个格子。"
+      },
+      {
+        "id": "lens",
+        "name": "联鉴镜",
+        "price": 11000,
+        "description": "查明同一件拍品的轮廓和品质，方便交叉筛选图鉴。"
+      }
+    ],
+    "packs": [
+      {
+        "id": "survey",
+        "name": "测绘包",
+        "price": 18000,
+        "stock": [
+          {
+            "id": "scanner",
+            "count": 2
+          },
+          {
+            "id": "prism",
+            "count": 1
+          }
+        ],
+        "description": "轮廓扫描仪 ×2 · 品质棱镜 ×1"
+      },
+      {
+        "id": "color",
+        "name": "鉴色包",
+        "price": 20000,
+        "stock": [
+          {
+            "id": "scanner",
+            "count": 1
+          },
+          {
+            "id": "prism",
+            "count": 2
+          }
+        ],
+        "description": "轮廓扫描仪 ×1 · 品质棱镜 ×2"
+      },
+      {
+        "id": "cross",
+        "name": "互证包",
+        "price": 23000,
+        "stock": [
+          {
+            "id": "scanner",
+            "count": 1
+          },
+          {
+            "id": "prism",
+            "count": 1
+          },
+          {
+            "id": "lens",
+            "count": 1
+          }
+        ],
+        "description": "轮廓扫描仪 ×1 · 品质棱镜 ×1 · 联鉴镜 ×1"
+      }
+    ]
+  },
+  "venues": [
+    {
+      "id": "beginner",
+      "name": "初级场",
+      "fee": 0,
+      "description": "普通藏品较多，也可能遇到稀疏货箱。"
+    },
+    {
+      "id": "intermediate",
+      "name": "中级场",
+      "fee": 5000,
+      "description": "装载量偏大，高品质拍品更常见。"
+    },
+    {
+      "id": "advanced",
+      "name": "高级场",
+      "fee": 20000,
+      "description": "整桌通常更满，出现高价藏品的机会最高。"
+    }
+  ],
+  "weights": [
+    6800,
+    2730,
+    425,
+    39,
+    5,
+    1,
+    6200,
+    2900,
+    795,
+    90,
+    13,
+    2,
+    5550,
+    3160,
+    1050,
+    200,
+    35,
+    5
+  ]
+}

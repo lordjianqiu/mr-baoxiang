@@ -1,0 +1,14 @@
+name: mr-baoxiang-pico-test
+services:
+  auction:
+    build: .
+    restart: unless-stopped
+    environment:
+      AUCTION_DEV_AUTH: "1"
+    ports:
+      - "127.0.0.1:8792:8787"
+    volumes:
+      - pico_test_data:/data
+
+volumes:
+  pico_test_data:

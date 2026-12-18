@@ -1,0 +1,3 @@
+{$AUCTION_DOMAIN} {
+    reverse_proxy auction:8787
+}

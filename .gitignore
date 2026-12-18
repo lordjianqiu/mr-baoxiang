@@ -1,0 +1,42 @@
+# Unity caches, local settings, and generated projects
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/.vs/
+/*.csproj
+/*.sln
+*.user
+
+# Build outputs and local profiling captures
+/Builds/
+/Build/
+/MemoryCaptures/
+/Recordings/
+*.apk
+*.aab
+
+# Local game data, configuration, and signing keys
+.env
+.env.*
+!.env.example
+secrets/
+*.sqlite*
+*.jks
+*.keystore
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Editor backups and OS metadata
+*.bak
+*.bak.meta
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Local QA screenshots
+/Assets/Screenshots/
+/Assets/Screenshots.meta

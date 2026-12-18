@@ -1,0 +1,7 @@
+*
+!Dockerfile
+!server.mjs
+!auction.mjs
+!intel.mjs
+!wallet.mjs
+!catalog.json
